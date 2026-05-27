@@ -1,0 +1,47 @@
+@import './tokens.css';
+@import 'katex/dist/katex.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--ink-base);
+    color: var(--ink-text);
+    font-family: var(--font-sans);
+    font-feature-settings: 'ss01', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+  code,
+  kbd,
+  pre,
+  .mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer components {
+  .panel {
+    background: var(--ink-panel);
+    border: 1px solid var(--ink-edge);
+    border-radius: 14px;
+  }
+  .panel-2 {
+    background: var(--ink-panel-2);
+    border: 1px solid var(--ink-edge);
+    border-radius: 12px;
+  }
+}

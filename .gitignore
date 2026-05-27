@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+*.log
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+
+app/node_modules/
+app/dist/
+app/.vite/
+app/tsconfig.tsbuildinfo
+
+.claude/
+last year/
